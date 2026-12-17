@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="318" viewBox="0 0 760 318">
+<rect width="760" height="318" fill="#170d05"/>
+<text x="24" y="40" fill="#fb923c" font-size="22" font-weight="bold">ARA 1209 · mean wait by channel (min)</text>
+<text x="24" y="86" fill="#f4f6fb" font-size="17">Phone</text><rect x="150" y="66" width="62" height="26" rx="8" fill="#fb923c"/><text x="224" y="86" fill="#facc15" font-size="16">0.3 min</text>
+<text x="24" y="138" fill="#f4f6fb" font-size="17">Chat</text><rect x="150" y="118" width="73" height="26" rx="8" fill="#fb923c"/><text x="235" y="138" fill="#facc15" font-size="16">0.4 min</text>
+<text x="24" y="190" fill="#f4f6fb" font-size="17">E-mail</text><rect x="150" y="170" width="520" height="26" rx="8" fill="#fb923c"/><text x="682" y="190" fill="#facc15" font-size="16">2.6 min</text>
+<text x="24" y="242" fill="#f4f6fb" font-size="17">WhatsApp</text><rect x="150" y="222" width="99" height="26" rx="8" fill="#fb923c"/><text x="261" y="242" fill="#facc15" font-size="16">0.5 min</text>
+</svg>
