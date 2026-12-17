@@ -1,0 +1,36 @@
+{
+  "scenarios": [
+    {
+      "name": "Phone",
+      "contactsPerHour": 120,
+      "handleMinutes": 6,
+      "agents": 16,
+      "costPerAgentHour": 38,
+      "hoursPerDay": 8
+    },
+    {
+      "name": "Chat",
+      "contactsPerHour": 90,
+      "handleMinutes": 9,
+      "agents": 18,
+      "costPerAgentHour": 34,
+      "hoursPerDay": 8
+    },
+    {
+      "name": "E-mail",
+      "contactsPerHour": 45,
+      "handleMinutes": 12,
+      "agents": 11,
+      "costPerAgentHour": 32,
+      "hoursPerDay": 8
+    },
+    {
+      "name": "WhatsApp",
+      "contactsPerHour": 75,
+      "handleMinutes": 7,
+      "agents": 12,
+      "costPerAgentHour": 36,
+      "hoursPerDay": 8
+    }
+  ]
+}
